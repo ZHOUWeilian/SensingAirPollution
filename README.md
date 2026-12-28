@@ -57,6 +57,6 @@ The demo source code is open-sourced and supports customized experiments with pr
 
 ### 2. Journal Version
 
-![Technical roadmap for the extended journal manuscript](https://github.com/ZHOUWeilian/SensingAirPollution/blob/main/Technicalroadmap.jpg)
+![Technical roadmap for the extended journal manuscript](https://github.com/ZHOUWeilian/SensingAirPollution/blob/main/Roadmap.png)
 
 *Technical roadmap of the extended journal manuscript.*
