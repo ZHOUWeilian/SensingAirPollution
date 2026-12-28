@@ -51,7 +51,7 @@ The demo source code is open-sourced and supports customized experiments with pr
 
 ### 1. Conference Version — ICESA 2025
 
-![Conceptual framework for the ICESA 2025 conference paper](https://github.com/ZHOUWeilian/SensingAirPollution/blob/main/concept_2.png)
+![Conceptual framework for the ICESA 2025 conference paper](https://github.com/ZHOUWeilian/SensingAirPollution/blob/main/concept_2.jpg)
 
 *Conceptual framework of the proposed method.*
 
