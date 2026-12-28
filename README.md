@@ -20,7 +20,7 @@ Zhou, W., Hou, H. C., & Wong, M. S. *Sensing Air Pollution via Streetscape Image
 
 **Status:** ✅ Accepted in *Sustainable Cities and Society*.
 
-Zhou, W., Hou, H. C., & Wong, M. S. (2026). Developing a relative visual perception framework for high-resolution street-level air pollution prediction and mapping. *Sustainable Cities and Society*, 108222. [DOI: 10.1016/j.scs.2026.108222](https://www.sciencedirect.com/science/article/abs/pii/S221067072601098X?via%3Dihub)
+Zhou, W., Hou, H. C., & Wong, M. S. (2026). Developing a relative visual perception framework for high-resolution street-level air pollution prediction and mapping. *Sustainable Cities and Society*, 108222. DOI:[10.1016/j.scs.2026.108222](https://www.sciencedirect.com/science/article/abs/pii/S221067072601098X?via%3Dihub)
 
 ---
 
